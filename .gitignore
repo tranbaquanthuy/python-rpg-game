@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+web/node_modules/
+
+# Build output
+web/dist/
+web/tsconfig.tsbuildinfo
+
+# Downloaded assets (run npm run download-models / download-items)
+web/public/models/*.glb
+web/public/models/*.gltf
+
+# Local saves / exports
+ai-rpg-save*.json
+*.local.json
+
+# Env & logs
+.env
+.env.*
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
